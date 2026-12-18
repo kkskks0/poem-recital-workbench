@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>古诗背诵工作台</title>
+<link rel="stylesheet" href="styles.css">
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="seal">诗</div>
+      <div>
+        <h1>古诗背诵工作台</h1>
+        <p class="brand-sub" id="brandSub">分级 · 计划 · 抽考</p>
+      </div>
+    </div>
+    <button class="who" id="who" data-act="profiles">
+      <span class="who-ava" id="whoAva">我</span>
+      <span class="who-txt"><b id="whoName">我</b><small id="whoMeta">已掌握 0 首</small></span>
+      <span class="who-arrow">▾</span>
+    </button>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-foot">
+      <div class="mode-switch">
+        <button data-act="mode" data-mode="daily" id="btnDaily">日常</button>
+        <button data-act="mode" data-mode="exam" id="btnExam">考级</button>
+      </div>
+      <div class="side-hint" id="sideHint"></div>
+      <div class="fs-row">
+        <span class="fs-label">字号</span>
+        <button data-act="fs" data-v="1">小</button>
+        <button data-act="fs" data-v="1.12">中</button>
+        <button data-act="fs" data-v="1.3">大</button>
+        <button data-act="fs" data-v="1.5">特大</button>
+      </div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar" id="topbar"></header>
+    <div class="reminder" id="reminder"></div>
+    <section class="view" id="view"></section>
+  </main>
+</div>
+<div id="modalRoot"></div>
+<div id="toast"></div>
+<script src="catalog.js"></script>
+<script src="readings.js"></script>
+<script src="pron.js"></script>
+<script src="pinyin.js"></script>
+<script src="graph.js"></script>
+<script src="audio/index.js"></script>
+<script src="records.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
